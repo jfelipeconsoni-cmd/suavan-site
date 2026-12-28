@@ -1,0 +1,25 @@
+{
+  "slug": "motorista_1_19",
+  "send_on": "2026-12-30",
+  "subject": "Um aviso novo no celular e uma correção na Política do Suavan",
+  "preheader": "Você não precisa aceitar de novo.",
+  "title": "A Política de Privacidade mudou",
+  "intro": "Você não precisa aceitar de novo. Desde 28 de dezembro de 2026, vale a versão 1.19 dos Termos de Uso e da Política de Privacidade do Suavan Motorista.",
+  "changed_title": "O que mudou",
+  "changed": [
+    "O aviso do dia: o Suavan passa a mandar um aviso no celular, no máximo um por dia, de manhã, quando há aluno sem data de fim ou acordo para renovar. Por enquanto, só para quem abriu o app pela última vez numa versão da 1.13 à 1.15. Sai por 14 dias seguidos e depois só às segundas, até completar 60 dias. Ele nunca leva nome, escola, valor ou número.",
+    "Corrigimos um erro: a escolha \"Ajude o Suavan a melhorar o app\" fica no seu celular, e não no seu perfil. Se você usa mais de um celular, ligue ou desligue em cada um, em Configurações, \"Privacidade\".",
+    "Atualizamos duas frases: o app já mostra as escolas com pais procurando van desde a versão 1.13, e a versão mínima para aparecer na busca segue a 1.11."
+  ],
+  "unchanged_title": "O que não mudou",
+  "unchanged": [],
+  "ads": "Se não quiser receber o aviso do dia, responda a este e-mail pedindo para parar.",
+  "buttons": [
+    { "label": "Ler a Política", "url": "https://suavan.com.br/privacidade/" },
+    { "label": "Ler os Termos", "url": "https://suavan.com.br/termos/" }
+  ],
+  "terms": "No app, os dois ficam em Configurações, \"Sobre o app\".",
+  "contact": "João, do Suavan",
+  "footer": "Você recebe este e-mail porque tem uma conta de motorista no Suavan. Ele avisa uma mudança nos documentos da sua conta. Dúvidas: privacidade@suavan.com.br.",
+  "reply_to": "privacidade@suavan.com.br"
+}
