@@ -1,22 +1,30 @@
 {
-  "slug": "motorista_1_19",
+  "slug": "motorista_1_20",
   "send_on": "2026-12-30",
-  "subject": "Um aviso novo no celular e uma correção na Política do Suavan",
+  "subject": "O que mudou na Política de Privacidade do Suavan Motorista",
   "preheader": "Você não precisa aceitar de novo.",
   "title": "A Política de Privacidade mudou",
-  "intro": "Você não precisa aceitar de novo. Desde 28 de dezembro de 2026, vale a versão 1.19 dos Termos de Uso e da Política de Privacidade do Suavan Motorista.",
+  "intro": "Você não precisa aceitar de novo. Desde 29 de dezembro de 2026, vale a versão 1.20 dos Termos de Uso e da Política de Privacidade do Suavan Motorista.",
   "changed_title": "O que mudou",
   "changed": [
-    "O aviso do dia: o Suavan passa a mandar um aviso no celular, no máximo um por dia, de manhã, quando há aluno sem data de fim ou acordo para renovar. Por enquanto, só para quem abriu o app pela última vez numa versão da 1.13 à 1.15. Sai por 14 dias seguidos e depois só às segundas, até completar 60 dias. Ele nunca leva nome, escola, valor ou número.",
-    "Corrigimos um erro: a escolha \"Ajude o Suavan a melhorar o app\" fica no seu celular, e não no seu perfil. Se você usa mais de um celular, ligue ou desligue em cada um, em Configurações, \"Privacidade\".",
-    "Atualizamos duas frases: o app já mostra as escolas com pais procurando van desde a versão 1.13, e a versão mínima para aparecer na busca segue a 1.11."
+    "A escolha \"Ajude o Suavan a melhorar o app\", que deixa o Microsoft Clarity gravar como você usa o app: até a versão 1.17, ela fica só no celular, e não no seu perfil, como a Política dizia por engano. A partir da versão 1.18, passa a ficar na sua conta, com quando você ligou ou desligou, e a valer em todo celular em que você entrar. Se ela estiver ligada, mesmo que você tenha ligado antes, o app já começa a gravar num celular novo, sem perguntar de novo. Para não ser gravado, desligue em Configurações, \"Privacidade\".",
+    "O aviso do dia: o Suavan passa a mandar um aviso no celular, no máximo um por dia, de manhã. A partir da versão 1.18 do app, ele lembra a mensalidade que vence hoje, a que está em atraso e o aluno sem data de fim ou com acordo para renovar. Se você abriu o app pela última vez numa versão da 1.13 à 1.15, ele lembra só os acordos. Ele nunca leva nome, escola, valor ou número.",
+    "As suas escolhas para esse aviso: a partir da versão 1.18, os lembretes que você liga ou desliga em Configurações e a marca \"Não vai renovar\" ficam guardados na sua conta. Eles voltam num celular novo, e o aviso respeita o que você escolheu.",
+    "Atualizamos duas frases: o app já mostra as escolas com pais procurando van desde a versão 1.13, e a versão mínima para aparecer na busca segue a 1.11.",
+    "O Aviso de privacidade dos alunos, escrito para os pais, acompanhou essas mudanças (versão 1.8)."
   ],
   "unchanged_title": "O que não mudou",
   "unchanged": [],
-  "ads": "Se não quiser receber o aviso do dia, responda a este e-mail pedindo para parar.",
+  "ads": "Para parar os avisos de mensalidade, a partir da versão 1.18, desligue os lembretes em Configurações, \"Notificações\". Para parar o dos acordos, responda a este e-mail.",
   "buttons": [
-    { "label": "Ler a Política", "url": "https://suavan.com.br/privacidade/" },
-    { "label": "Ler os Termos", "url": "https://suavan.com.br/termos/" }
+    {
+      "label": "Ler a Política",
+      "url": "https://suavan.com.br/privacidade/"
+    },
+    {
+      "label": "Ler os Termos",
+      "url": "https://suavan.com.br/termos/"
+    }
   ],
   "terms": "No app, os dois ficam em Configurações, \"Sobre o app\".",
   "contact": "João, do Suavan",
