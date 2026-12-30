@@ -1,21 +1,28 @@
 {
-  "slug": "motorista_1_20",
-  "send_on": "2026-12-30",
+  "slug": "motorista_1_21",
+  "send_on": "2026-12-31",
   "subject": "O que mudou na Política de Privacidade do Suavan Motorista",
   "preheader": "Você não precisa aceitar de novo.",
   "title": "A Política de Privacidade mudou",
-  "intro": "Você não precisa aceitar de novo. Desde 29 de dezembro de 2026, vale a versão 1.20 dos Termos de Uso e da Política de Privacidade do Suavan Motorista.",
+  "intro": "Você não precisa aceitar de novo. Desde 30 de dezembro de 2026, vale a versão 1.21 dos Termos de Uso e da Política de Privacidade do Suavan Motorista. Este e-mail junta também o que mudou na versão 1.20, de 29 de dezembro.",
   "changed_title": "O que mudou",
   "changed": [
+    "A sua chave Pix e a sua mensagem de cobrança: a partir da versão 1.19 do app, o que você salvar fica na sua conta, no servidor, cifrado, e volta se você trocar de celular. O que você já tinha salvado só vai para a conta quando você salvar de novo ou escolher essa chave no app.",
+    "O CPF: se você salvar o seu CPF como chave Pix, o número fica guardado, cifrado. É a única exceção: o CPF do seu cadastro continua guardado só como código. O servidor consegue abrir a chave, para devolvê-la a você, e por isso nós também conseguimos.",
+    "O recibo: a partir da versão 1.19, você escolhe se a cidade aparece. A cidade que você já tinha salvado continua no recibo até você mudar.",
+    "Um celular por vez: a partir da versão 1.19, a sua conta fica aberta só no último celular em que você entrou. O outro, se também estiver nessa versão, sai da conta. Para isso, guardamos o código do seu último login.",
+    "Dois pontos que faltavam na Política: o provedor de contas registra o IP de cada login, e sair da conta não apaga a cópia dos dados que está no celular. Antes de vender, dar ou emprestar o celular, desinstale o app.",
     "A escolha \"Ajude o Suavan a melhorar o app\", que deixa o Microsoft Clarity gravar como você usa o app: até a versão 1.17, ela fica só no celular, e não no seu perfil, como a Política dizia por engano. A partir da versão 1.18, passa a ficar na sua conta, com quando você ligou ou desligou, e a valer em todo celular em que você entrar. Se ela estiver ligada, mesmo que você tenha ligado antes, o app já começa a gravar num celular novo, sem perguntar de novo. Para não ser gravado, desligue em Configurações, \"Privacidade\".",
     "O aviso do dia: o Suavan passa a mandar um aviso no celular, no máximo um por dia, de manhã. A partir da versão 1.18 do app, ele lembra a mensalidade que vence hoje, a que está em atraso e o aluno sem data de fim ou com acordo para renovar. Se você abriu o app pela última vez numa versão da 1.13 à 1.15, ele lembra só os acordos. Ele nunca leva nome, escola, valor ou número.",
     "As suas escolhas para esse aviso: a partir da versão 1.18, os lembretes que você liga ou desliga em Configurações e a marca \"Não vai renovar\" ficam guardados na sua conta. Eles voltam num celular novo, e o aviso respeita o que você escolheu.",
     "Atualizamos duas frases: o app já mostra as escolas com pais procurando van desde a versão 1.13, e a versão mínima para aparecer na busca segue a 1.11.",
-    "O Aviso de privacidade dos alunos, escrito para os pais, acompanhou essas mudanças (versão 1.8)."
+    "O Aviso de privacidade dos alunos, escrito para os pais, acompanhou essas mudanças (versão 1.9)."
   ],
   "unchanged_title": "O que não mudou",
-  "unchanged": [],
-  "ads": "Para parar os avisos de mensalidade, a partir da versão 1.18, desligue os lembretes em Configurações, \"Notificações\". Para parar o dos acordos, responda a este e-mail.",
+  "unchanged": [
+    "O Pix continua indo direto da família para você. O Suavan não recebe o dinheiro, não tem acesso à sua conta no banco e não mostra a sua chave no app das famílias."
+  ],
+  "ads": "A partir da versão 1.19, você troca ou tira a chave quando quiser, em Configurações, \"Cobrança e Pix\". Para parar os avisos de mensalidade, a partir da versão 1.18, desligue os lembretes em Configurações, \"Notificações\". Para parar o dos acordos, responda a este e-mail.",
   "buttons": [
     {
       "label": "Ler a Política",
@@ -26,7 +33,7 @@
       "url": "https://suavan.com.br/termos/"
     }
   ],
-  "terms": "No app, os dois ficam em Configurações, \"Sobre o app\".",
+  "terms": "No app, os dois ficam em \"Sobre o app\", dentro de Configurações.",
   "contact": "João, do Suavan",
   "footer": "Você recebe este e-mail porque tem uma conta de motorista no Suavan. Ele avisa uma mudança nos documentos da sua conta. Dúvidas: privacidade@suavan.com.br.",
   "reply_to": "privacidade@suavan.com.br"
